@@ -81,7 +81,7 @@ public class WorldDrawLayerHighlight : WorldDrawLayer
 			return;
 		}
 		_tilesLit ??= MakeTilesLit();
-		_material ??= MaterialPool.MatFrom("anonymous.SmurphWorldMapSearch/Highlight", ShaderDatabase.WorldOverlayAdditive, new Color(0f, 1f, 1f, 0.35f), 3560);
+		_material ??= MaterialPool.MatFrom("anonymous.SmurphWorldMapSearch/Highlight", ShaderDatabase.WorldOverlayAdditive, Color.cyan, 3560);
 		LayerSubMesh layerSubMesh = GetRefreshedSubMesh();
 		foreach (PlanetTile planetTile in _added)
 		{
