@@ -1,0 +1,25 @@
+<ModMetaData>
+	<name>swms</name>
+	<author>anonymous</author>
+	<packageId>anonymous.SmurphWorldMapSearch</packageId>
+	<modVersion>0.1.0</modVersion>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
+	<description>Search the whole world, not just the named spots.
+
+Vanilla's world search only looks at a handful of tile names. This mod adds every world tile to the search set and matches against what actually matters when you are picking a landing site: biome, wild plants (including mutator additions), world features, hilliness, rock types, coastal tiles, and the growing period, spelled out the way you'd say it ("growing never", "growing 20/60", "growing always").
+
+Matching tiles are highlighted on the planet with a cyan overlay while the search dialog is open, and tiles without a name show their biome instead of coming up blank.</description>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+	</loadAfter>
+</ModMetaData>
